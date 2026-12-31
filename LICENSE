@@ -6,11 +6,12 @@ Author        {{AUTHOR}}
 
 1. Scope
 
-This license applies to the software identified above and to contributions
-expressly placed under it. "Licensors" are the holders of the relevant rights
-in those contributions. "You" means a person or organization exercising the
-permissions granted here. The English text governs. Translations are for
-reference.
+"NGPL Code" means the code of the software identified above, except for
+parts supplied under other licenses, and any contributions expressly
+licensed under NGPLv3. It includes the original portions retained in copies
+and adaptations. "Licensors" are the holders of the relevant rights in
+NGPL Code. "You" means a person or organization exercising the permissions
+granted here. The English text governs. Translations are for reference.
 
 "Source" means the preferred form in which the software is developed and
 modified. It includes editable code, required interface definitions, build
@@ -20,49 +21,103 @@ You may omit separately available, unmodified general-purpose tools and
 system components. Obfuscated code, patches alone, generated listings and
 links to another version are insufficient.
 
-"A Build" means an executable, library, plug-in, installer, software archive
-or other software product made from Source. A "Source Derivative" is a new
-software work developed by modifying, adapting, incorporating or integrating
-covered Source, including a wrapper developed using that Source. "Covered
-Software" includes the original software, Source Derivatives, their Source
-and Builds, and versions made by processing those Builds.
+A "Build" means an executable, library, plug-in, installer or other software
+product prepared for use, including a packaged application that runs from
+scripts. An archive used solely to deliver editable Source is Source.
+If a Build includes Source, using that Source to develop a new version
+does not by itself count as processing the Build under section 5.
+
+A "Source Derivative" is a new software work developed by modifying,
+adapting, incorporating or integrating NGPL Code in source form. It
+includes a wrapper that incorporates such code.
+
+"Covered Software" includes the original software, Source Derivatives and
+any software that integrates NGPL Code or a Build of it as a functional
+component. It includes their Source, Builds and versions made by processing
+those Builds. Section 3 applies to the whole integrated work even where
+different licenses govern its parts. Section 5 addresses independent programs.
 
 An "Output" is a non-software result created by using Covered Software,
 such as an image, animation, motion track, model or numerical result.
-A Build or a copy of covered code is never an Output.
+A Build or a copy of NGPL Code is never an Output.
 
-2. Permission to use and develop
+2. Permitted use and excluded enterprise activities
 
-Each licensor grants you a worldwide, non-exclusive, royalty-free license
-to run, study, reproduce, modify, build and distribute their contribution,
-subject to these terms. You may develop and experiment locally in private.
-Private use creates no duty to publish your private work. The rules on
-public source, attribution and sale below apply when you provide software
-to others, provide it as a service or share Outputs, as specified below.
+Subject to these terms, each Licensor grants you a worldwide, non-exclusive,
+royalty-free license to run, study, reproduce, modify, build and distribute
+their contribution. Individuals may use Covered Software commercially on
+their own account subject to sections 3 through 6. Earning income from
+your own work does not by itself make you an enterprise.
 
-3. Public source and inheritance
+An "enterprise" is a company, partnership or other business organization.
+The following activities are excluded from every grant in this license.
 
-If you give another person a copy of Covered Software, offer it for download
-or enable others to use its functionality as a service, you must make the
-complete corresponding Source of the version you provide publicly available
-under NGPLv3. This includes modified versions and software incorporating
-covered Source, even if only part of that Source is used. Apply this license
-to the entire resulting software work. Publish the Source by the time you
-first provide the software or service. Keep it freely accessible while you
-offer that version. Each copy must include its Source or a working public
-link to that exact Source. Show the link where users access a service.
-Access to Source must require no payment, purchase or confidentiality pledge.
+(a) Selling Covered Software, in Source or Build form, to an enterprise or
+    providing an enterprise with paid access to its functionality, whether
+    directly or through an intermediary.
+
+(b) Commercial use of Covered Software by or on behalf of an enterprise.
+    This includes internal business operations, development of
+    commercial products, production of Outputs for the business and provision
+    of commercial services, even if the enterprise neither distributes the
+    software nor charges for it. Employees, contractors and others acting
+    for the enterprise are subject to this exclusion even when using a
+    personal account or device.
+
+Neither authorship, publication of Source, attribution nor a resale waiver
+under section 4 authorizes either activity. Section 7 addresses rights
+independent of this license.
+
+Private development and experimentation do not by themselves require
+publication of private work. The exclusions above still apply.
+
+3. Public source and choice of license
+
+When you rely on this license to give another person a copy of Covered
+Software, offer it for download or make its functionality available to
+others as a service, publish the complete corresponding Source of the
+entire version you provide. Include all integrated parts, including
+wrappers and additions under other licenses, even if only part of the
+NGPL Code is used. Each successive provider has this duty while the
+software incorporates NGPL Code or integrates a Build of it, whether
+supplied free of charge or for payment.
+
+Publish the Source by the time you first provide the software or service.
+Keep it freely accessible while you offer that version. Each copy must
+include its Source or a working public link to that exact Source. Show the
+link where users access a service. Access to Source must require no payment,
+purchase or confidentiality pledge. A charge permitted by section 4 for a
+Build or service must leave a free way to obtain the corresponding Source.
+
+When publication is required, license your own additions under NGPLv3 or a
+more permissive open source license. For this purpose, a more permissive
+license allows anyone to use, study, copy, modify, build, distribute and
+sell the addition for any purpose, in source and compiled form, with or
+without changes, on terms that allow you to comply with this license for
+the integrated work. The MIT License is one example.
+
+This choice applies only to the material you add and have the right to
+license. It gives you no right to relicense upstream code, even in a file
+you modify. NGPL Code remains under NGPLv3. Respect the licenses of all
+other parts. Neither your choice nor a resale waiver under section 4
+reduces the duty to publish complete Source.
+
+An addition used separately under its own license is outside these terms
+if it contains no NGPL Code and does not integrate a Build of that code.
+Anyone who integrates it with NGPL Code or such a Build again must comply
+with this section when providing the resulting software or service.
 
 Retain this license, the original identification block, copyright notices,
 and prior credits in the Source and accompanying notices for each Build.
-Identify your changes, their dates, your own authorship and your source
-location separately. Do not suggest endorsement by a previous author.
-Anyone receiving a copy has the same rights and duties directly under
-this license. Do not impose new restrictions on those rights.
+Identify which license governs each part, your changes, their dates, your
+own authorship and your source location. Do not suggest endorsement by a
+previous author. Recipients receive rights in NGPL Code directly from its
+Licensors under this license. Do not impose new restrictions on those rights.
 
 4. Who may sell a Build
 
-Only the author of the particular software version may sell its Builds.
+All sales under this section are subject to section 2. By default, only
+the author of a particular version of Covered Software may sell its Builds.
 For the original version this is the author identified above. For a Source
 Derivative it is the author of the new original implementation contributed
 to that version, acting with the necessary rights. Joint authors may act
@@ -76,6 +131,18 @@ Recompiling unchanged Source, changing names, labels, metadata or appearance,
 or making only mechanical changes does not create a new right of sale.
 Other recipients may share compliant copies without charge.
 
+The author of a Source Derivative entitled to sell it under sections 2,
+3 and 5 may expressly waive protection against resale of that version's
+own Builds. Identify the version in a written notice permitting recipients
+to resell its Builds unchanged. Joint authors must act together or through
+their authorized representative. Choosing a more permissive license for
+some or all additions does not itself waive protection.
+
+Recipients may resell those unchanged Builds if they pass on the notice
+and comply with sections 2 and 3. The waiver covers no other version,
+upstream Build or product made by processing a Build. It changes no
+source license or attribution duty.
+
 A sale includes requiring money or other consideration to receive or access
 a Build, whether directly, as a subscription, as a mandatory donation, in a
 paid bundle, or through paid remote access to the Build as a service.
@@ -83,25 +150,29 @@ Charging for an Output under section 6 is a separate matter.
 
 5. Protection against resale of existing Builds
 
-You may not sell another author's Build or any product made by altering,
-patching, translating, wrapping, converting, embedding, bundling or otherwise
-processing that Build. This prohibition follows the Build through every
-such transformation. Publishing the wrapper, rebuild instructions, recovered
-code or other accompanying source does not confer a right of sale.
+Except for the unchanged resale permitted by section 4, you may not sell
+another author's Build of Covered Software. You may not sell a product made
+by altering, patching, translating, wrapping, converting, embedding, bundling
+or otherwise processing that Build. This prohibition follows the Build
+through every such transformation. Publishing the wrapper, rebuild
+instructions, recovered code or other accompanying source does not confer
+a right of sale.
 
 To integrate Covered Software into a software product that you intend to
 sell under this license, start from the published Source, create your own
-Source Derivative, publish its complete Source under NGPLv3, and build that
+Source Derivative, publish its complete Source under section 3, and build that
 version from Source. Do not include someone else's prebuilt copy as the
 basis of your product. A free wrapper or redistribution of an existing Build
 must also satisfy section 3, including publication of the wrapper's Source
 when the Build is incorporated into the resulting software.
 
-An independently developed program does not become a Source Derivative
-merely by exchanging ordinary input and output files with a separate,
-user-supplied program. This provision gives no right to bundle, resell or
-require payment for access to that program. It does not relicense another
-party's code or override any third-party license.
+An independent program does not become Covered Software merely because
+it shares a repository or release page with Covered Software, or exchanges
+ordinary input and output files with a separate, user-supplied program.
+This does not exempt a program that incorporates NGPL Code or integrates a
+Build as a component. It gives no right to bundle, sell or charge for access
+to the separate program, relicense another party's code or override any
+third-party license.
 
 6. Attribution for Outputs
 
@@ -114,32 +185,52 @@ credits. An attribution line may use the following form.
 
     {{PROJECT}} ({{REPOSITORY}}) by {{AUTHOR}}
 
-You may charge for your Outputs, including commercial creative work.
-You do not have to disclose your models, assets, project files or other
-working materials solely because you used the software. No ownership of
-your Outputs is transferred to the licensors. Covered software included
-in a deliverable remains subject to sections 3 through 5.
+Subject to section 2, you may charge for Outputs, including commercial
+creative work. Receiving or using an Output alone does not constitute use
+of Covered Software. You do not have to disclose your models, assets,
+project files or other working materials solely because you used the
+software. No ownership of your Outputs is transferred to the Licensors.
+Covered Software included in a deliverable remains subject to sections
+2 through 5.
 
-7. Other rights and separate permission
+7. Reserved rights and independent licenses
 
-Each contributor grants a non-exclusive, worldwide, royalty-free patent
+For both activities excluded in section 2, NGPLv3 reserves the relevant
+rights to their holders and grants no permission. An author who wishes to
+sell Covered Software to an enterprise or authorize enterprise commercial
+use must do so outside NGPLv3, either under a different license or through
+a separate private written grant. Purchasing a copy alone does not
+authorize enterprise commercial use.
+
+Only the relevant rights holders or their authorized representatives may
+grant those rights. Each grant covers only the material and activities
+within its scope. Rights in an addition do not confer authority to license
+another person's contribution. No rights holder is required to offer
+separate terms.
+
+Each Licensor grants a non-exclusive, worldwide, royalty-free patent
 license to the extent necessarily exercised by the permitted uses of their
 contribution as supplied, within the conditions of this license. No rights
 in unrelated patents or trademarks are granted. Nothing limits statutory
 rights that exist independently of this license. If other obligations prevent
 compliance, this license does not authorize the conflicting activity.
-Only the relevant rights holders can grant separate written permission
-for additional uses. A later version of NGPL requires their express consent.
+
+Other additional permissions must also come from the relevant rights
+holders in writing. A later version of NGPL requires their express consent.
 
 8. Breach and reinstatement
 
 Using rights granted here signifies acceptance. Violating these conditions
-terminates the violator's permissions. Compliant downstream users keep theirs.
-Once the violation stops and its consequences are remedied, permission
-resumes provisionally and becomes permanent for that violation if the
-licensor does not terminate it within 60 days of the remedy. On the first
-notice of a violation from a licensor, remedy within 30 days of notice
-permanently restores permission from that licensor for that violation.
+terminates the violator's permissions under this license. Compliant
+downstream users keep theirs. A separate grant is governed by its own terms.
+
+Apply the following rules separately for each Licensor. Once you stop the
+violation and remedy its consequences, permission resumes provisionally.
+It becomes permanent for that violation if the Licensor does not terminate
+it within 60 days after the remedy. If this is your first notice of a
+violation from that Licensor and you complete the remedy within 30 days
+after receiving it, permission from that Licensor is restored permanently
+for that violation upon remedy, without the 60-day waiting period.
 
 9. Warranty and liability
 
