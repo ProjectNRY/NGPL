@@ -1,56 +1,15 @@
-# NGPLv3
+# NGPLv3 vs. GPLv3
 
-Nyirusu General Public License 是一份要求公开源码、限制成品转售和企业商用的自定义软件许可草案。以 [英文正文](LICENSE) 为准，另附 [中文译本](LICENSE.zh-CN)。
+| | [GPLv3](https://www.gnu.org/licenses/gpl-3.0.html) | [NGPLv3](LICENSE) · [Chinese translation](LICENSE.zh-CN) |
+|---|---|---|
+| Enterprises | Companies may use and buy the software commercially. | Sales to enterprises and commercial use by or on behalf of enterprises require separate permission. |
+| Resale | Anyone may sell compliant copies. | Only the version’s author may sell builds by default. A derivative author may allow unchanged resale in writing. |
+| Source | Distributing binaries triggers source obligations. Running a service alone does not. | Publish complete source for free when sharing software or offering it as a service. |
+| Derivatives | Distribute the covered work as a whole under GPLv3. | NGPL code stays under NGPL. Your additions may use a compatible, more permissive open source license. |
+| Creative outputs | No general credit requirement. | Credit the project, repository and authors when sharing outputs. |
 
-**个人可以按条款开展商业活动。NGPLv3 不授权向企业销售软件，也不授权企业商用。** 对这两类行为，NGPLv3 仅为权利人保留权利。即使是作者本人，也不能凭 NGPLv3 向企业销售软件或授予企业商用权限。
-
-## 使用场景
-
-| 情形 | 规则 |
-| --- | --- |
-| 个人私下开发、实验 | 无须公开私人成果 |
-| 个人独立创作并出售动画、模型等输出作品 | 按第六条署名，可以收费，无须公开创作工程。客户仅取得作品不等于使用软件 |
-| 个人基于源码开发有独创性的新版本 | 按第三、五条公开整套对应源码并自行构建后，作者可向其他个人销售该版本成品 |
-| 按 NGPLv3 对外提供软件、下载或在线功能 | 无论是否收费，首次提供时即须免费公开该版本的完整对应源码，提供期间保持可用 |
-| 个人转售他人制作的成品 | 默认禁止。第四条的书面声明可允许原样转售指定衍生版，仍不得据此卖给企业 |
-| 向企业销售软件或提供付费访问 | 第二条第一项排除这种交易。经由个人或中间方销售也一样 |
-| 企业内部生产、开发商业产品、提供商业服务 | 第二条第二项排除企业商用，即使软件免费取得、仅在企业内部运行 |
-| 员工或承包方代表企业商用 | 即便使用个人电脑、个人账号或自行编译的版本，也属于企业商用 |
-
-## 企业相关权利由谁保留
-
-第二条分别约束销售方和使用方。个人获得创作收入本身不等于企业商用。个人独立制作动画后将成片卖给企业，与受企业指派、代表企业使用软件制作动画，适用不同的规则。前者按第六条保留作品署名，后者属于企业商用。
-
-作者如需向企业销售软件或授权企业商用，须在 NGPLv3 之外另选许可证或私下书面授权。具体权限取决于另行授权的范围。购买软件、公开源码、署名或取得第四条的转售声明，都不会自动取得企业商用权限。仅对新增代码享有权利的作者无权替上游授权。
-
-## 新增代码与完整成品
-
-假设个人开发者甲使用 NGPLv3 的求解器源码，新增自己编写的界面，为新增代码选择 MIT 许可证，并从源码构建了有独创性的新版本。乙是另一位个人开发者。
-
-| 甲或乙的操作 | 适用规则 |
-| --- | --- |
-| 甲发布新版本 | 公开求解器、界面和必要构建材料，分别标明许可。求解器仍适用 NGPLv3，甲的新增代码可采用 MIT |
-| 乙只取出不含 NGPL 代码、也未集成其成品的 MIT 界面 | 按 MIT 使用该部分 |
-| 乙保留求解器并向他人提供软件或服务 | 仍须公开乙所提供版本的完整对应源码。仅公开求解器或界面都不够 |
-| 乙给上游预编译成品套壳 | 公开外壳源码也不能取得销售权。免费分发仍须履行第三条 |
-| 乙希望原样转售甲的完整成品 | 甲选择 MIT 不代表放弃防转售保护。甲须明确允许该版本原样转售，乙须附上声明并遵守第二、三条 |
-
-甲可在发布说明中写明以下内容，按实际情况填写项目和版本。共同作者须共同决定或通过授权代表作出声明。
-
-> 依据 NGPLv3 第四条，我允许接收者原样转售我从源码构建的 Example 1.2.0 衍生版成品。转售时须附上本声明并遵守第二、三条。本声明不涵盖上游成品、其他版本或再加工产品，不允许据此向企业销售软件或供企业商用，也不改变源码许可或署名义务。
-
-仅用于交付可编辑源码的 ZIP 按源码处理，解压即可使用的脚本应用包属于成品。可以从成品附带的源码出发开发新版本。即使成品收费，对应源码仍须免费公开。
-
-独立程序仅共用仓库或发布页面，或仅通过常规输入输出文件与用户自行提供的另一独立程序交换数据，不因此受 NGPLv3 约束。程序若已包含 NGPL 代码或将其成品集成为功能组件，第五条的独立程序例外不适用。
-
-## 应用模板
+## Apply NGPLv3
 
 ```sh
-python apply_license.py ./out --project "Example" --repository "Team/Example" --author "Author (Team)"
+python apply_license.py ./out --project Example --repository Team/Example --author "Author Name"
 ```
-
-将生成的两个文件放入项目根目录和发布包。衍生版本保留原署名，并标明每部分适用的许可证、修改内容、修改日期、贡献者和源码位置。目标目录中已有许可时，填写工具会停止以避免覆盖。
-
-条款设计参考 [GPLv3](https://www.gnu.org/licenses/gpl-3.0.html) 对应源码、衍生作品和下游权利的安排，另行起草。NGPLv3 对企业商用和成品转售设有限制，不符合 [OSI 的开源定义](https://opensource.org/osd)。项目使用自定义标识 `LicenseRef-NGPL-3.0`。
-
-允许复制本许可模板、翻译和填写适用项目的信息。允许自由使用、复制、修改和分发本仓库的填写工具及说明文档。填写授权仅适用于你有权授权的代码。

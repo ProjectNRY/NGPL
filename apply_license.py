@@ -1,4 +1,4 @@
-"""Instantiate the English NGPLv3 terms and the matching Chinese translation."""
+"""Fill both NGPLv3 templates."""
 import argparse
 from pathlib import Path
 import re
